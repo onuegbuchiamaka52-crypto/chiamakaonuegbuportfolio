@@ -31,8 +31,8 @@ function SkillsPage() {
       <div className="grid gap-x-14 gap-y-12 md:grid-cols-2">
         {skills.map((g, i) => (
           <section key={g.group}>
-            <p className="eyebrow text-primary">{String(i + 1).padStart(2, "0")}</p>
-            <h2 className="mt-2 border-b border-foreground/80 pb-3 text-3xl">{g.group}</h2>
+            <p className="eyebrow text-highlight">{String(i + 1).padStart(2, "0")}</p>
+            <h2 className="mt-2 border-b border-primary pb-3 text-3xl text-primary">{g.group}</h2>
             <ul>
               {g.items.map((item) => (
                 <li key={item} className="border-b border-border py-3">

@@ -62,7 +62,7 @@ function ResumePage() {
               <p className="eyebrow">{x.period}</p>
               <h3 className="mt-2 text-2xl sm:text-3xl">{x.role}</h3>
               <p className="mt-1 italic">{x.place}</p>
-              <ul className="mt-4 max-w-2xl list-disc space-y-2 pl-5 marker:text-primary">
+              <ul className="mt-4 max-w-2xl list-disc space-y-2 pl-5 marker:text-highlight">
                 {x.points.map((p) => (
                   <li key={p}>{p}</li>
                 ))}

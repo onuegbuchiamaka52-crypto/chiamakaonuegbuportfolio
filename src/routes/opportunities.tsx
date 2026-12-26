@@ -34,8 +34,8 @@ function OpportunitiesPage() {
         <ul className="grid gap-x-10 sm:grid-cols-2">
           {availability.items.map((item) => (
             <li key={item.name} className="border-b border-border py-5">
-              <p className="eyebrow inline-flex items-center gap-2 text-primary">
-                <span className="size-1.5 rounded-full bg-primary" aria-hidden /> Open
+              <p className="eyebrow inline-flex items-center gap-2 text-highlight">
+                <span className="size-1.5 rounded-full bg-highlight" aria-hidden /> Open
               </p>
               <h3 className="mt-2 text-2xl">{item.name}</h3>
               <p className="mt-1 text-muted-foreground">{item.detail}</p>
@@ -55,10 +55,10 @@ function OpportunitiesPage() {
         </ul>
       </Section>
 
-      <div className="mt-10 bg-accent px-6 py-10 text-accent-foreground sm:px-10">
+      <div className="mt-10 bg-primary px-6 py-10 text-primary-foreground sm:px-10">
         <h2 className="text-3xl sm:text-4xl">Have something in mind?</h2>
         <p className="mt-3 max-w-xl">Tell me about your project, role or event and I will reply as soon as I can.</p>
-        <Button asChild size="lg" className="mt-6 font-sans">
+        <Button asChild size="lg" variant="secondary" className="mt-6 font-sans">
           <Link to="/contact">
             Contact me <ArrowRight aria-hidden />
           </Link>

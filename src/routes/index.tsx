@@ -36,23 +36,23 @@ function Index() {
 
   return (
     <div className="mx-auto max-w-5xl px-5 sm:px-8">
-      <section className="border-b border-foreground/80 py-12 sm:py-20">
+      <section className="border-b border-primary py-12 sm:py-20">
         <p className="eyebrow flex flex-wrap items-center gap-x-3 gap-y-2">
-          <span className="inline-flex items-center gap-2 text-primary">
-            <span className="size-1.5 rounded-full bg-primary" aria-hidden />
+          <span className="inline-flex items-center gap-2 text-highlight">
+            <span className="size-1.5 rounded-full bg-highlight" aria-hidden />
             {availability.status}
           </span>
           <span aria-hidden>·</span>
           <span>{profile.location}</span>
         </p>
-        <h1 className="mt-6 text-5xl sm:text-7xl md:text-8xl">
-          Chiamaka <span className="italic">Onuegbu</span>
+        <h1 className="mt-6 text-5xl text-primary sm:text-7xl md:text-8xl">
+          Chiamaka <span className="italic text-highlight">Onuegbu</span>
         </h1>
         <p className="mt-6 max-w-2xl text-xl italic text-muted-foreground sm:text-2xl">{profile.tagline}</p>
 
         <div className="mt-10 grid gap-8 md:grid-cols-[minmax(0,1fr)_16rem] md:gap-12">
           <div>
-            <p className="eyebrow">Abstract</p>
+            <p className="eyebrow text-highlight">Abstract</p>
             <p className="mt-3 max-w-xl">{profile.intro}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="lg" className="font-sans">
@@ -60,7 +60,7 @@ function Index() {
                   View my work <ArrowRight aria-hidden />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-foreground/60 bg-transparent font-sans">
+              <Button asChild size="lg" variant="outline" className="border-primary bg-transparent text-primary font-sans">
                 <a href={profile.cvUrl} target="_blank" rel="noreferrer">
                   <Download aria-hidden /> Download CV
                 </a>
@@ -68,7 +68,7 @@ function Index() {
             </div>
           </div>
           <div>
-            <p className="eyebrow">Keywords</p>
+            <p className="eyebrow text-highlight">Keywords</p>
             <ul className="mt-3 space-y-1 italic">
               {profile.focus.map((f) => (
                 <li key={f}>{f}</li>
@@ -79,7 +79,7 @@ function Index() {
       </section>
 
       <section className="border-b border-border py-12 sm:py-16">
-        <h2 className="eyebrow">Contents</h2>
+        <h2 className="eyebrow text-highlight">Contents</h2>
         <ol className="mt-6">
           {navItems.slice(1).map((item, i) => (
             <li key={item.to} className="border-b border-border last:border-b-0">
@@ -101,7 +101,7 @@ function Index() {
 
       <section className="grid gap-10 border-b border-border py-12 sm:py-16 md:grid-cols-2 md:gap-14">
         <div>
-          <h2 className="eyebrow">Featured publication</h2>
+          <h2 className="eyebrow text-highlight">Featured publication</h2>
           <h3 className="mt-4 text-2xl sm:text-3xl">{publication.title}</h3>
           <p className="mt-4 text-base text-muted-foreground">{publication.meta}</p>
           <p className="mt-5">
@@ -111,7 +111,7 @@ function Index() {
           </p>
         </div>
         <div>
-          <h2 className="eyebrow">Open to</h2>
+          <h2 className="eyebrow text-highlight">Open to</h2>
           <ul className="mt-4">
             {availability.items.map((item) => (
               <li key={item.name} className="border-b border-border py-3 text-xl first:pt-0 last:border-b-0">

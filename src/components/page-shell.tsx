@@ -17,9 +17,9 @@ export function PageShell({
     <article className="mx-auto max-w-5xl px-5 sm:px-8">
       <header className="border-b border-border py-12 sm:py-16">
         <p className="eyebrow">
-          <span className="text-primary">§ {number}</span> · {label}
+          <span className="text-highlight">§ {number}</span> · {label}
         </p>
-        <h1 className="mt-4 max-w-3xl text-4xl sm:text-6xl">{title}</h1>
+        <h1 className="mt-4 max-w-3xl text-4xl text-primary sm:text-6xl">{title}</h1>
         {lede ? <p className="mt-6 max-w-2xl text-xl italic text-muted-foreground">{lede}</p> : null}
       </header>
       <div className="py-10 sm:py-14">{children}</div>
@@ -31,7 +31,7 @@ export function PageShell({
 export function Section({ label, children }: { label: string; children: ReactNode }) {
   return (
     <section className="grid gap-4 border-b border-border py-10 first:pt-0 last:border-b-0 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-10">
-      <h2 className="eyebrow pt-1.5">{label}</h2>
+      <h2 className="eyebrow pt-1.5 text-highlight">{label}</h2>
       <div className="min-w-0">{children}</div>
     </section>
   );

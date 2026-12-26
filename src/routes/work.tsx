@@ -38,7 +38,7 @@ function WorkPage() {
               className="grid gap-3 border-b border-border py-10 first:pt-0 last:border-b-0 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-10"
             >
               <p className="eyebrow pt-1.5">
-                <span className="text-primary">{String(i + 1).padStart(2, "0")}</span> · {item.kind}
+                <span className="text-highlight">{String(i + 1).padStart(2, "0")}</span> · {item.kind}
               </p>
               <div className="min-w-0">
                 <h2 className="text-2xl sm:text-3xl">{item.title}</h2>
