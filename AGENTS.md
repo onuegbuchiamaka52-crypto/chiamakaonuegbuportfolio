@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All portfolio copy (bio, résumé, skills, work, availability, links) lives in `src/content/profile.ts`; route files only present it. Why: one place to update when the owner's details change.
+- Each section the owner names is its own route under `src/routes/`, listed in `src/components/site-nav.ts`. Why: every section is shareable and crawlable.
